@@ -1,0 +1,7 @@
+# Python deps for scripts/ (ACE-Step installs its own deps separately via uv)
+torch
+torchaudio
+demucs
+librosa
+soundfile
+numpy

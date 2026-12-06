@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Big stuff that must never go into git
+# ACE-Step clone + its multi-GB model checkpoints
+tools/
+incoming/*
+!incoming/.gitkeep
+output/*
+!output/.gitkeep
+
+# Audio files anywhere
+*.wav
+*.mp3
+*.aif
+*.aiff
+*.flac
+*.m4a
+
+# OS junk
+.DS_Store
+Thumbs.db
