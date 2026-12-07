@@ -31,14 +31,14 @@ Audio, models and the venv are git-ignored, so the repo stays tiny and syncs fas
 
 ### macOS
 ```bash
-git clone <your-repo-url> dj-ai-studio && cd dj-ai-studio
+git clone https://github.com/s-sreedhar/dj-ai-studio.git dj-ai-studio && cd dj-ai-studio
 chmod +x setup/setup_mac.sh && ./setup/setup_mac.sh
 ./scripts/start_acestep.sh          # open http://127.0.0.1:7860
 ```
 
 ### Windows (PowerShell) — clone to a non-C: drive, e.g. E:\
 ```powershell
-git clone <your-repo-url> E:\dj-ai-studio; cd E:\dj-ai-studio
+git clone https://github.com/s-sreedhar/dj-ai-studio.git E:\dj-ai-studio; cd E:\dj-ai-studio
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 .\setup\setup_windows.ps1
 .\scripts\start_acestep.ps1
@@ -46,7 +46,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
 ### Linux / WSL2
 ```bash
-git clone <your-repo-url> dj-ai-studio && cd dj-ai-studio
+git clone https://github.com/s-sreedhar/dj-ai-studio.git dj-ai-studio && cd dj-ai-studio
 chmod +x setup/setup_linux.sh && ./setup/setup_linux.sh
 ./scripts/start_acestep.sh
 ```
