@@ -74,3 +74,4 @@ Just need format conversion? `./scripts/export.sh` (or `.\scripts\export.ps1`).
   them needs the rights holder's permission. ACE-Step originals are yours to use.
 
 Problems? See [docs/troubleshooting.md](docs/troubleshooting.md).
+Using an AI agent to install or work on this repo? Point it at [AGENTS.md](AGENTS.md).
